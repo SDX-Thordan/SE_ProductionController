@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <CubeBlocks>
+        <Definition xsi:type="MyObjectBuilder_ProgrammableBlockDefinition">
+            <Id>
+                <TypeId>MyProgrammableBlock</TypeId>
+                <SubtypeId>ProductionController</SubtypeId>
+            </Id>
+
+            <DisplayName>Production Controller Program Block</DisplayName>
+            <Description>todo description</Description>
+            <Icon>Textures\GUI\Icons\Cubes\EventController_large.dds</Icon>
+
+            <CubeSize>Large</CubeSize>
+            <BlockTopology>TriangleMesh</BlockTopology>
+            <Size x="1" y="1" z="1" />
+            <ModelOffset x="0" y="0" z="0" />
+            <Model>Models\Cubes\Large\EventController.mwm</Model>
+
+            <Components>
+                <Component Subtype="SteelPlate" Count="11" />
+                <Component Subtype="Construction" Count="4" />
+                <Component Subtype="LargeTube" Count="2" />
+                <Component Subtype="Motor" Count="1" />
+                <Component Subtype="Display" Count="1" />
+                <Component Subtype="Computer" Count="2" />
+                <Component Subtype="SteelPlate" Count="10" />
+            </Components>
+
+            <CriticalComponent Subtype="Display" Index="0" />
+
+            <MirroringZ>Y</MirroringZ>
+            <MirroringY>Z</MirroringY>
+
+            <BuildProgressModels>
+                <Model BuildPercentUpperBound="0.33" File="Models\Cubes\Large\EventControllerConstruction_1.mwm" />
+                <Model BuildPercentUpperBound="0.66" File="Models\Cubes\Large\EventControllerConstruction_2.mwm" />
+                <Model BuildPercentUpperBound="1.00" File="Models\Cubes\Large\EventControllerConstruction_3.mwm" />
+            </BuildProgressModels>
+
+            <BlockPairName>EventController</BlockPairName>
+            <EdgeType>Light</EdgeType>
+            <BuildTimeSeconds>12</BuildTimeSeconds>
+            <ResourceSinkGroup>Utility</ResourceSinkGroup>
+            <RequiredPowerInput>0.0005</RequiredPowerInput>
+            <DamageEffectName>Damage_Electrical_Damaged</DamageEffectName>
+            <DamagedSound>ParticleElectrical</DamagedSound>
+            <DestroyEffect>BlockDestroyedExplosion_Large</DestroyEffect>
+            <DestroySound>WepSmallWarheadExpl</DestroySound>
+            <IsAirTight>true</IsAirTight>
+            <EmissiveColorPreset>EventController</EmissiveColorPreset>
+            <PCU>100</PCU>
+        </Definition>
+    </CubeBlocks>
+</Definitions>
